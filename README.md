@@ -1,8 +1,13 @@
 I enter a room.
-It contains a complicated mechanism with two buttons, and a computer.
 
-One button dispenses delicious juice.
-The other permanently jams the machine.
+On a high platform out of reach is a bottle of delicious juice.
+
+There is also a complicated Rube Goldberg mechanism, ending in two tracks.
+A ball going down one track will push the juice over the edge of the platform so I can drink it.
+The other will knock it the other way and make it inaccessible.
+
+There are also two balls, either of which I can set in motion by pulling a piece of string.
+However, it is not at all clear which ball will end in which track.
 
 On the computer there is a program that simulates the machine.
 
