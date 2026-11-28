@@ -44,25 +44,21 @@ I used to simulate each of a list of candidate molecules, to pitch the most prom
 These simulations were of just the atoms in the molecule, not of the surrounding world including the chemist and the measuring instrument.
 
 As we saw in the juice scenario, decision by simulation hit an infinite loop.
-It is the inclusion of the agent making the decision that is responsible for the loop.
-If the computer was not in the room but outside of it, someone outside running the whole-room simulation would encounter no such issue.
+Not because the room is impossible to simulate.
+Someone outside the room could simulate it without issue.
+Only because the simulation must invoke itself.
 
-The juice-craving robot avoided this problem in the usual way, by simulating just a small subsystem of interest.
+The juice-craving robot avoided this problem in the usual way, by simulating just the system of interest in their environment.
 I'd rather not rely on this.
-
-I think it's important for robots to be able to decide in environment models that include themselves, not as a practical matter necessarily, but for the development of game theory, with the robots as our model agents.
-For example, in the prisoner's dilemma, it is interesting to consider David Lewis's prisoner's dilemma against a replica of yourself.
-Then, the trick of viewing only your environment as a machine will not work, since it contains another identical machine.
-
-But even without considering player-vs-player, you are there in the environment in player-vs-environment games too.
-We can ask: how can we decide what lever to pull, using the whole-room simulation?
+Ultimately the reason is that I want to play robots against each other in games like [David Lewis's prisoner's dilemma against a replica of yourself](https://www.jstor.org/stable/2265034).
+But even when you don't encounter a replica of yourself, you are there in every decision problem, at least in a sufficiently complete model.
+We can address all the same issues by asking: how can we decide what lever to pull, using the whole-room simulation?
 
 One idea is that the simulator should model me as a playable avatar.
 Then I could try out each lever and see what happens.
 But that seems to be just a disguised way of excluding myself from the simulation.
-I have extended the boundary of the simulation past the contraption, but only as far as my skin, or casing, since I'm a robot.
+I have extended the boundary of the simulation past the contraption, but only as far as my skin (or casing, since I'm a robot).
 My internal mechanisms, my program, is not being simulated.
-
 
 In the whole-room simulation, there's only one inaccuracy: the computer itself.
 It's just an empty box.
