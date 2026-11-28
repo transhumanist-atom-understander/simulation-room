@@ -9,10 +9,10 @@ The other will knock it to the back of the shelf, forever inacesssible.
 There are also two levers.
 Although all the machinery is in plain sight, it is not at all clear which lever will activate which rod.
 
-Thankfully, there is also a computer.
-The computer stores a complete snapshot of the room, taken the moment I closed the door behind me.
+Thankfully, there is also a "planning terminal", an extremely powerful simulation computer.
+The terminal stores a complete snapshot of the room, taken the moment I closed the door behind me.
 
-The computer has a program that simulates the contraption, with either of the two levers pulled.
+The terminal has a program that simulates the contraption, with either of the two levers pulled.
 Although I want the juice, I leave that aside for the moment, tempted by another progam, which simulates the entire room, including me.
 
 I am, in fact, as perfectly predictable as the machine.
@@ -25,8 +25,8 @@ That seems impossible because the simulation is perfect, but for robot juice, wh
 
 Running it looks just like watching a security camera recording.
 I see myself walk in and look around, and realizing this will never go anywhere, I speed up the simulation.
-I see myself sitting down at the computer and running this very program.
-On the little simulated screen, I see myself walking into the room, sitting down at the computer.
+I see myself sitting down at the planning terminal and running this very program.
+On the little simulated screen, I see myself walking into the room, sitting down at the terminal.
 And almost too small to see, a simulated screen in the simulation, showing myself walking in.
 
 I realize, now, that the simulation is no longer running in faster than real time, but much slower, under the pressure of running hundreds, thousands of nested simulations.
@@ -60,12 +60,18 @@ But that seems to be just a disguised way of excluding myself from the simulatio
 I have extended the boundary of the simulation past the contraption, but only as far as my skin (or casing, since I'm a robot).
 My internal mechanisms, my program, is not being simulated.
 
-In the whole-room simulation, there's only one inaccuracy: the computer itself.
-It's just an empty box.
+## How to decide with a deterministic simulation of myself
+
+When I previously posted about a scenario like this, [Tapatakt suggested a modification to the whole-room simulation](https://www.lesswrong.com/posts/xaYyNqg24hagyPKgj/how-to-prove-a-counterfactual-in-space-pizza-court?commentId=aebDTDgWumv2ak4kB).
+First it has a much more restricted user interface.
+Instead of displaying the simulation as a video, it just gives a final decision: let's say, a number "1" or number "2".
+
+Furthermore, there's one thing left out of the simulation: the planning terminal itself.
+The simulated terminal is just an empty box, appearing on the outside like a planning terminal.
 
 Two simulations are run: one where the dummy planning terminal displays the number "1", and one where it displays the number "2".
 The run continues until I return to the computer, and type either "good" or "bad".
 Once both finish, the real computer displays "1" or "2", depending on which got the "good" feedback.
 
-We don't have to identify some particular part of the world as "me".
-Instead we identify it as the predictive mechanism.
+The extraordinary thing about this kind of simulation is that it fully includes me, the robot, my whole program, deterministically.
+Every step of the simulation proceeds lawfully, without any miraculous intervention to force one lever pulled or the other, except for the output of the dummy planning terminal.
