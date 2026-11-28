@@ -37,7 +37,7 @@ I pull the left lever and get my juice, the delicious juice that robots crave.
 
 (What juice do robots crave? How about tritiated water to power my betavoltaics.)
 
-## Simulation when you're not a part of the system
+## The usual trick of excluding yourself from the simulation
 
 People make decisions with simulations like the contraption simulation.
 I used to simulate each of a list of candidate molecules, to pitch the most promising to our organic chemist collaborator to synthesize.
