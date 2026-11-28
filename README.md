@@ -1,33 +1,41 @@
 I enter a room.
 
-On a high platform out of reach is a bottle of delicious juice.
+On a high shelf is a bottle of delicious juice, sitting just on the edge but out of reach.
 
-There is also a complicated Rube Goldberg mechanism, ending in two tracks.
-A ball going down one track will push the juice over the edge of the platform so I can drink it.
-The other will knock it the other way and make it inaccessible.
+There is also a Rube Goldberg mechanism, ending in two rods.
+One will knock the juice over the edge and down to my level.
+The other will knock it to the back of the shelf, forever inacesssible.
 
-There are also two balls, either of which I can set in motion by pulling a piece of string.
-However, it is not at all clear which ball will end in which track.
+There are also two levers.
+Although all the machinery is in plain sight, it is not at all clear which lever will activate which rod.
 
-On the computer there is a program that simulates the machine.
+Thankfully, there is also a computer.
+The computer stores a complete snapshot of the room, taken the moment I closed the door behind me.
 
-There is also a program that simulates the entire room, from the moment I walked in and closed the door behind me.
+The computer has a program that simulates the contraption, with either of the two levers pulled.
+Although I want the juice, I leave that aside for the moment, tempted by another progam, which simulates the entire room, including me.
 
 I am, in fact, as perfectly predictable as the machine.
 We can think of some excuse for this.
 Perhaps I'm a robot.
-Or perhaps I'm a disembodied computer program, the whole room is a virtual environment, and the "simulation" is really just another instance.
+Or perhaps I'm a disembodied computer program, the whole room is a virtual environment, and the "simulation" is really just launching another instance.
 
-The whole-room simulation is not only useless, but boring.
+I run the whole-room simulation, eager to see how my choice goes.
+If I see myself pulling the lever and getting juice, I can then just pull that lever in real life.
+And if not, I figured, I can just do the opposite of what I did in the simulation.
+That seems impossible because the simulation is perfect, but for delicious juice, what could stop me?
+
 Running it looks just like watching a security camera recording.
-It seems exciting at first, because I hope to see my own future.
-But instead, all I see is myself sitting down at the computer and running this very program.
+I see myself walk in and look around, and realizing this will never go anywhere, I speed up the simulation.
+I see myself sitting down at the computer and running this very program.
 On the little simulated screen, I see myself walking into the room, sitting down at the computer.
 And almost too small to see, a simulated screen in the simulation, showing myself walking in.
-As more start up, the simulation slows down.
-I was at first running it at faster than real time, but the pressure of rendering all these simulations is overloading its processors.
 
-The dispenser-only simulation is works fine, and I get my juice.
+I realize, now, that the simulation is no longer running in faster than real time.
+Under the pressure of running hundreds, thousands of nested simulations, it is seriously lagging, and as curious as I was to see my own future, I lose patience.
+
+I close the whole-room simulation and run the contraption-only simulation, once for each lever.
+I pull the left lever and get my juice, the delicious juice that robots crave.
 
 The dispenser-only simulation is what decision theory was before anyone thought of Newcomb's problem.
 In Savage's theory, an "act" is a function mapping a state of the world to a consequence.
