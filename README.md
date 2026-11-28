@@ -1,3 +1,5 @@
+# Making decisions with a simulation that includes yourself
+
 I enter a room.
 
 On a high shelf is a bottle of delicious juice, sitting just on the edge but out of reach.
