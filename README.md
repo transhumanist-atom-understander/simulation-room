@@ -37,19 +37,15 @@ I pull the left lever and get my juice, the delicious juice that robots crave.
 
 Simulation in real life is like the contraption-only simulation.
 But it was not obvious that simulation _had_ to exclude the decider.
-Even the great decision theorist LJ Savage missed it, in his book _The Foundations of Statistics_.
 
-In Savage's decision theory, an _act_ is a function that maps a state of the world to a consequence.
-For the juice-craving robot, there is only one possible state of the world: the full model of the contraption.
-But there are two acts, mapping to juice or no juice.
+The great decision theorist LJ Savage missed it, in his book _The Foundations of Statistics_.
+He defined an _act_ is a function that maps a state of the world to a consequence.
+Although "state of the world" sounds cosmic, he defines the "world" as "the object of interest".
+In his example of making an omelette and deciding what to do with an egg that may or may not be rotten, the world is the egg.
 
-"World" seems like an inappropriate term for a contraption, in Savage's book, it is defined as "the object of interest".
-For example, in the decision problem of what to do with an egg that may or may not be rotten, the world is the egg.
-Readers concerned that this may be too narrow a conception of "the world" will find that he goes on to consider: "if the person is interested in the only brown egg in a dozen, should that egg or the whole dozen be taken as the world?"
-
-After proposing the world of a dozen eggs, he does consider that the state of the world may be the "exact and entire past, present, and future history of the universe".
-He does not seem to realize the inconsistency with his own definition of an act, which presumes that two different acts can map the same state to two different consequences.
-The future history of the universe is compatible with only one consequence.
+He reveals that he doesn't understand the necessity for this narrow focus in his discussion of another definition of "state of the world", which seems more appropriate for the name: the "exact and entire past, present, and future history of the universe".
+His objection is that it is "vague", and that "mathematical experience" justifies the use of "modest little worlds".
+_My_ objection is that we could not define two different acts mapping the same state to two different consequences, if the world includes "the future history of the universe" and thus the consequence.
 
 The juice-craving robot avoided this problem in the usual way, by simulating just the system of interest in their environment.
 I'd rather not rely on this.
