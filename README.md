@@ -36,16 +36,6 @@ I pull the left lever and get my juice, the delicious juice that robots crave.
 ## The usual trick of excluding yourself from the simulation
 
 Simulation in real life is like the contraption-only simulation.
-But it was not obvious that simulation _had_ to exclude the decider.
-
-The great decision theorist LJ Savage missed it, in his book _The Foundations of Statistics_.
-He dicusses different definitions of "the state of the world", from "whether a particular egg is rotten" to "the exact and entire past, present, and future history of the universe".
-What he overlooks is that the more expansive definition includes the agent's actions and their consequences.
-This makes nonsense of his formalism, which defines "act" functions that map the same state of the world to different consequences.
-
-Penrose missed it, in _The Emperor's New Mind_.
-He considers the paradox that in a deterministic universe, "one could in principle calculate what one was going to do next, and then one could ‘decide’ to do something quite different".
-But his conclusion is that the time step in the underlying physics would have to be uncomputable.
 
 The juice-craving robot avoided this problem in the usual way, by simulating just the system of interest in their environment.
 I'd rather not rely on this.
