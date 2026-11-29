@@ -58,7 +58,7 @@ First of all, the planning terminal no longer gives video, just displays "Left" 
 When I see its answer, I pull the corresponding lever on the contraption, and then type into the terminal either "juice" or "no juice".
 
 To get the answer, the terminal does two whole-room simulations.
-In these simulations, it replaces itself with a dummy, displaying "Left" in one simulation and "Right" in the other.
+In these simulations, it replaces itself with an empty box, displaying "Left" in one simulation and "Right" in the other.
 Once both of my simulated selves type in their answers, the terminal (the real one) displays whatever led to juice.
 
 To me that's a fully satisfying solution for a single-player game.
