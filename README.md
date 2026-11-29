@@ -64,3 +64,7 @@ When I see its answer, I pull the corresponding lever on the contraption, and th
 To get the answer, the terminal does two whole room simulations.
 In these simulations, the terminal is replaced with a dummy, displaying "Left" in one simulation and "Right" in the other.
 Once it gets the answers from my simulated self, it displays whatever led to juice.
+
+The dummy terminal idea also works where it's really needed, in two-player games.
+I'm more used to something similar using proofs rather than simulation, like asking "[what would my opponent do if they had a proof of my cooperation?](https://www.lesswrong.com/posts/KRyuwyQiaDPdaHnuk/inside-the-mind-of-a-fair-player-cooperating)".
+(By the way, I recently posted [an explanation of why that's equivalent to the more usual FairBot](https://www.lesswrong.com/posts/KRyuwyQiaDPdaHnuk/inside-the-mind-of-a-fair-player-cooperating)).
