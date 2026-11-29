@@ -53,13 +53,13 @@ Ultimately the reason is that I want to play robots against each other in games 
 But even when you don't encounter a replica of yourself, you are there in every decision problem, at least in a sufficiently complete model.
 We can address all the same issues by asking: how can we decide what lever to pull, using the whole-room simulation?
 
+## How to decide with a deterministic simulation of myself
+
 One idea is that the simulator should model me as a playable avatar.
 Then I could try out each lever and see what happens.
 But that seems to be just a disguised way of excluding myself from the simulation.
 I have extended the boundary of the simulation past the contraption, but only as far as my skin (or casing, since I'm a robot).
 My internal mechanisms, my program, is not being simulated.
-
-## How to decide with a deterministic simulation of myself
 
 When I previously posted about a scenario like this, [Tapatakt suggested a modification to the whole-room simulation](https://www.lesswrong.com/posts/xaYyNqg24hagyPKgj/how-to-prove-a-counterfactual-in-space-pizza-court?commentId=aebDTDgWumv2ak4kB).
 First it has a much more restricted user interface.
