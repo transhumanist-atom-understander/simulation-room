@@ -42,10 +42,11 @@ This works, and the juice-craving robot has no complaint.
 But why couldn't we use whole-room simulation?
 Do we really have to narrow the scope, even with an arbitrarily powerful computer?
 
-It's important to handle nested simulations for game theory.
+It's important to handle nested simulations for game theory—that is, player-vs-player.
 For example, there's the classic problem of two robots in a prisoner's dilemma.
 
-But the same issue is already there in a single-player game, and it's unsatisfying to rely on a narrow simulation to paper over the recursion.
+But the same issue is already there in the player-vs-environment example above.
+To me it's unsatisfying to rely on a narrow simulation to paper over the recursion.
 
 So let's not be satisfied with the contraption-only simulation.
 What kind of whole-room simulation could have been used to make the decision?
@@ -63,5 +64,3 @@ When I see its answer, I pull the corresponding lever on the contraption, and th
 To get the answer, the terminal does two whole room simulations.
 In these simulations, the terminal is replaced with a dummy, displaying "Left" in one simulation and "Right" in the other.
 Once it gets the answers from my simulated self, it displays whatever led to juice.
-
-The dummy terminal solution is the one used for two-player games in logical decision theory or open-source game theory.
