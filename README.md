@@ -6,7 +6,7 @@ On a high shelf is a bottle of delicious juice, sitting just on the edge but out
 There is also a Rube Goldberg mechanism, which will either knock the juice to the back of the shelf, or down to my level, depending on which of two hammers swings.
 
 There are also two levers, which set the contraption in motion in different ways.
-Although machinery is in plain sight, I cannot tell which lever will swing which hammer.
+Although the machinery is in plain sight, I cannot tell which lever will swing which hammer.
 
 Thankfully, there is also a planning terminal, an extremely powerful simulation computer.
 The terminal has a program that simulates the contraption.
@@ -17,7 +17,7 @@ It works because I am a robot, as perfectly predictable as the contraption.
 I run the whole-room simulation, eager to see how my choice goes.
 If I see myself pulling a lever and getting juice, then I know what to do.
 
-And if not, I figured, I could just do the opposite of what I did in the simulation.
+And if not, I figure, I could just do the opposite of what I did in the simulation.
 That seems impossible, but for robot juice, what could stop me?
 
 Running it looks just like watching a security camera recording, but sped up 10x.
@@ -56,12 +56,11 @@ What kind of whole-room simulation could have been used to make the decision?
 One idea is for the simulation to work like a videogame, with a playable avatar.
 This extends the boundary of the simulation past the contraption, but only as far as my skin.
 
-
 There's [a solution I like better](https://www.lesswrong.com/posts/xaYyNqg24hagyPKgj/how-to-prove-a-counterfactual-in-space-pizza-court?commentId=aebDTDgWumv2ak4kB), because it simulates me as a mechanism.
 First of all, the planning terminal no longer gives video, just displays "Left" or "Right".
 When I see its answer, I pull the corresponding lever on the contraption, and then type into the terminal either "juice" or "no juice".
 
-To get the answer, the terminal does two whole room simulations.
+To get the answer, the terminal does two whole-room simulations.
 In these simulations, the terminal is replaced with a dummy, displaying "Left" in one simulation and "Right" in the other.
 Once it gets the answers from my simulated self, it displays whatever led to juice.
 
