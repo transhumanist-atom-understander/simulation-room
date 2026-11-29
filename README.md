@@ -35,14 +35,21 @@ I pull the left lever and get my juice, the delicious juice that robots crave.
 
 ## The usual trick of excluding yourself from the simulation
 
-People make decisions with simulations like the contraption simulation.
-I used to simulate each of a list of candidate molecules, to pitch the most promising to our organic chemist collaborator to synthesize.
-These simulations were of just the atoms in the molecule, not of the surrounding world including the chemist and the measuring instrument.
+Simulation in real life is like the contraption-only simulation.
+But it was not obvious that simulation _had_ to exclude the decider.
+Even the great decision theorist LJ Savage missed it, in his book _The Foundations of Statistics_.
 
-As we saw in the juice scenario, decision by simulation hit an infinite loop.
-Not because the room is impossible to simulate.
-Someone outside the room could simulate it without issue.
-Only because the simulation must invoke itself.
+In Savage's decision theory, an _act_ is a function that maps a state of the world to a consequence.
+For the juice-craving robot, there is only one possible state of the world: the full model of the contraption.
+But there are two acts, mapping to juice or no juice.
+
+"World" seems like an inappropriate term for a contraption, in Savage's book, it is defined as "the object of interest".
+For example, in the decision problem of what to do with an egg that may or may not be rotten, the world is the egg.
+Readers concerned that this may be too narrow a conception of "the world" will find that he goes on to consider: "if the person is interested in the only brown egg in a dozen, should that egg or the whole dozen be taken as the world?"
+
+After proposing the world of a dozen eggs, he does consider that the state of the world may be the "exact and entire past, present, and future history of the universe".
+He does not seem to realize the inconsistency with his own definition of an act, which presumes that two different acts can map the same state to two different consequences.
+The future history of the universe is compatible with only one consequence.
 
 The juice-craving robot avoided this problem in the usual way, by simulating just the system of interest in their environment.
 I'd rather not rely on this.
