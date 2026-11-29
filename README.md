@@ -33,34 +33,30 @@ I pull the left lever and get my juice, the delicious juice that robots crave.
 
 (What juice do robots crave? How about tritiated water to power my betavoltaics.)
 
-## The usual trick of excluding yourself from the simulation
+## What's wrong with excluding yourself from the simulation?
 
-Simulation in real life is like the contraption-only simulation.
+Simulation in real life has a narrow scope, like the contraption-only simulation.
+As the robot in the simulation, I have my juice and have no complaint.
 
-The juice-craving robot avoided this problem in the usual way, by simulating just the system of interest in their environment.
-I'd rather not rely on this.
-Ultimately the reason is that I want to play robots against each other in games like [David Lewis's prisoner's dilemma against a replica of yourself](https://www.jstor.org/stable/2265034).
-But even when you don't encounter a replica of yourself, you are there in every decision problem, at least in a sufficiently complete model.
-We can address all the same issues by asking: how can we decide what lever to pull, using the whole-room simulation?
+But as the writer, I want to know, why couldn't we use whole-room simulation?
+Even with an arbitrarily powerful computer, do we really have to narrow the scope?
+
+Ultimately the reason I want to handle nested simulations is for game theory.
+One classic problem is a robot playing a prisoner's dilemma against another identical robot.
+
+But we can address all the same issues in a single-player game.
+So let's not be satisfied with the contraption-only simulation, and ask: what kind of whole-room simulation could have been used to make the decision?
 
 ## How to decide with a deterministic simulation of myself
 
-One idea is that the simulator should model me as a playable avatar.
-Then I could try out each lever and see what happens.
-But that seems to be just a disguised way of excluding myself from the simulation.
-I have extended the boundary of the simulation past the contraption, but only as far as my skin (or casing, since I'm a robot).
-My internal mechanisms, my program, is not being simulated.
+One idea is for the simulation to work like a videogame, with a playable avatar.
+This extends the boundary of the simulation past the contraption, but only as far as my skin.
 
-When I previously posted about a scenario like this, [Tapatakt suggested a modification to the whole-room simulation](https://www.lesswrong.com/posts/xaYyNqg24hagyPKgj/how-to-prove-a-counterfactual-in-space-pizza-court?commentId=aebDTDgWumv2ak4kB).
-First it has a much more restricted user interface.
-Instead of displaying the simulation as a video, it just gives a final decision: let's say, a number "1" or number "2".
 
-Furthermore, there's one thing left out of the simulation: the planning terminal itself.
-The simulated terminal is just an empty box, appearing on the outside like a planning terminal.
+There's [a solution I like better](https://www.lesswrong.com/posts/xaYyNqg24hagyPKgj/how-to-prove-a-counterfactual-in-space-pizza-court?commentId=aebDTDgWumv2ak4kB) which simulates me as a mechanism.
+First of all, planning terminal no longer gives video, just displays "Left" or "Right".
+When I see its answer, I pull the corresponding lever, and then type into the computer either "juice" or "no juice".
 
-Two simulations are run: one where the dummy planning terminal displays the number "1", and one where it displays the number "2".
-The run continues until I return to the computer, and type either "good" or "bad".
-Once both finish, the real computer displays "1" or "2", depending on which got the "good" feedback.
-
-The extraordinary thing about this kind of simulation is that it fully includes me, the robot, my whole program, deterministically.
-Every step of the simulation proceeds lawfully, without any miraculous intervention to force one lever pulled or the other, except for the output of the dummy planning terminal.
+The terminal does a whole room simulation, except for the terminal itself, which is replaced with a dummy.
+Actually it does two simulations, one with the dummy terminal displaying "Left", the other with it displaying "Right".
+The simulations continue until it gets the answers from my simulated self, then it displays whatever led to juice.
