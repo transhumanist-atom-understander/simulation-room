@@ -68,4 +68,4 @@ To me that's a fully satisfying solution for a single-player game.
 But in the single-player game we could have avoided the issue, so what about game theory?
 Then you're not simulating yourself, but an adversary, [and have to deal with them trying to probe whether it's a dummy terminal](https://www.lesswrong.com/posts/5X8bXKaPNiZsNw2FG/a-failed-solution-to-open-source-game-theory-1).
 But a provability analogue seems to work: "[what would my opponent do if they had a proof of my cooperation?](https://www.lesswrong.com/posts/KRyuwyQiaDPdaHnuk/inside-the-mind-of-a-fair-player-cooperating)"
-(By the way, I recently posted [an explanation of why that's equivalent to the more usual FairBot](https://www.lesswrong.com/posts/KRyuwyQiaDPdaHnuk/inside-the-mind-of-a-fair-player-cooperating)).
+(By the way, I recently posted [an explanation of why that's equivalent to the more usual FairBot](https://www.lesswrong.com/posts/A6vtipePkrQuuebKF/from-fairbot-to-other-cooperation-conditions-by-substitution)).
