@@ -45,7 +45,7 @@ I pull the left lever and get my juice, the delicious juice that robots crave.
 Simulation in real life has a narrow scope, like the contraption-only simulation.
 This works, and the juice-craving robot has no complaint.
 
-But why couldn't we use whole-room simulation?
+But why couldn't we use the whole-room simulation?
 Do we really have to narrow the scope, even with an arbitrarily powerful computer?
 
 It's important to handle nested simulations for game theory—that is, player-vs-player.
