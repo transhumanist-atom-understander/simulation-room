@@ -42,19 +42,10 @@ I pull the left lever and get my juice, the delicious juice that robots crave.
 
 ## What's wrong with excluding yourself from the simulation?
 
-Simulation in real life has a narrow scope, like the contraption-only simulation.
-This works, and the juice-craving robot has no complaint.
-
-But why couldn't we use the whole-room simulation?
+The contraption-only simulation works, but why couldn't we use the whole-room simulation?
 Do we really have to narrow the scope, even with an arbitrarily powerful computer?
 
-It's important to handle nested simulations for game theory—that is, player-vs-player.
-For example, there's the classic problem of two robots in a prisoner's dilemma.
-
-But the same issue is already there in the player-vs-environment example above.
-To me it's unsatisfying to rely on a narrow simulation to paper over the recursion.
-
-So let's not be satisfied with the contraption-only simulation.
+Let's not be satisfied with the contraption-only simulation.
 What kind of whole-room simulation could have been used to make the decision?
 
 ## How to decide with a deterministic simulation of myself
