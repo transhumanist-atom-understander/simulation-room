@@ -2,7 +2,7 @@ Decision theory without uncertainty is so stupid simple there's nothing to say a
 There's a list of options, each maps to a consequence, you pick the consequence you like best.
 
 That seems to have been the attitude before Newcomb's problem.
-But I think the issues Newcomb's problem raised were always there, as we can see if we take a computational perspective on even the simplest decision problems.
+But the issues Newcomb's problem raised were always there, as we can see if we take a computational perspective on even the simplest decision problems.
 
 ## Pulling a lever for juice reward
 
