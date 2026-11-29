@@ -5,8 +5,8 @@ On a high shelf is a bottle of delicious juice, sitting just on the edge but out
 
 There is also a Rube Goldberg mechanism, which will either knock the juice to the back of the shelf, or down to my level, depending on which of two hammers swings.
 
-There are also two levers.
-The machinery is in plain sight, but I cannot tell which lever will swing which hammer.
+There are also two levers, which set the contraption in motion in different ways.
+Although machinery is in plain sight, I cannot tell which lever will swing which hammer.
 
 Thankfully, there is also a planning terminal, an extremely powerful simulation computer.
 The terminal has a program that simulates the contraption.
@@ -20,12 +20,13 @@ If I see myself pulling a lever and getting juice, then I know what to do.
 And if not, I figured, I could just do the opposite of what I did in the simulation.
 That seems impossible, but for robot juice, what could stop me?
 
-Running it looks just like watching a security camera recording.
-In 10x speed, I see myself walk in and sit down at the planning terminal.
+Running it looks just like watching a security camera recording, but sped up 10x.
+I see myself walk in and sit down at the planning terminal, and watch the little simulated screen.
 
-On the little simulated screen, I again see myself walking into the room, starting up the planning terminal, and then almost too small to see, a simulated screen in that simulation.
+On that screen, I again see myself walk into the room and sit at the terminal.
+And then almost too small to see, a simulated screen in that simulation.
 
-I realize, now, that the simulation is no longer running in faster than real time, but much slower, under the pressure of running hundreds, thousands of nested simulations.
+This continues with thousands of nested simulations, but now much slower than real time.
 As curious as I was to see my own future, I lose patience.
 
 I close the whole-room simulation and run the contraption-only simulation, once for each lever.
@@ -39,13 +40,15 @@ Simulation in real life has a narrow scope, like the contraption-only simulation
 This works, and the juice-craving robot has no complaint.
 
 But why couldn't we use whole-room simulation?
-Even with an arbitrarily powerful computer, do we really have to narrow the scope?
+Do we really have to narrow the scope, even with an arbitrarily powerful computer?
 
-Ultimately the reason I want to handle nested simulations is for game theory.
-One classic problem is a robot playing a prisoner's dilemma against another identical robot.
+It's important to handle nested simulations for game theory.
+For example, there's the classic problem of two robots in a prisoner's dilemma.
 
-But we can address all the same issues in a single-player game.
-So let's not be satisfied with the contraption-only simulation, and ask: what kind of whole-room simulation could have been used to make the decision?
+But the same issue is already there in a single-player game, and it's unsatisfying to rely on a narrow simulation to paper over the recursion.
+
+So let's not be satisfied with the contraption-only simulation.
+What kind of whole-room simulation could have been used to make the decision?
 
 ## How to decide with a deterministic simulation of myself
 
@@ -55,8 +58,10 @@ This extends the boundary of the simulation past the contraption, but only as fa
 
 There's [a solution I like better](https://www.lesswrong.com/posts/xaYyNqg24hagyPKgj/how-to-prove-a-counterfactual-in-space-pizza-court?commentId=aebDTDgWumv2ak4kB), because it simulates me as a mechanism.
 First of all, the planning terminal no longer gives video, just displays "Left" or "Right".
-When I see its answer, I pull the corresponding lever, and then type into the terminal either "juice" or "no juice".
+When I see its answer, I pull the corresponding lever on the contraption, and then type into the terminal either "juice" or "no juice".
 
-Two get the answer, the terminal does two whole room simulations.
+To get the answer, the terminal does two whole room simulations.
 In these simulations, the terminal is replaced with a dummy, displaying "Left" in one simulation and "Right" in the other.
 Once it gets the answers from my simulated self, it displays whatever led to juice.
+
+The dummy terminal solution is the one used for two-player games in logical decision theory or open-source game theory.
