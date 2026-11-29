@@ -1,35 +1,29 @@
 # Making decisions with a simulation that includes yourself
 
 I enter a room.
-
 On a high shelf is a bottle of delicious juice, sitting just on the edge but out of reach.
 
-There is also a Rube Goldberg mechanism, ending in two rods.
-One will knock the juice over the edge and down to my level.
-The other will knock it to the back of the shelf, forever inacesssible.
+There is also a Rube Goldberg mechanism, which will either knock the juice to the back of the shelf, or down to my level, depending on which of two hammers swings.
 
 There are also two levers.
-Although all the machinery is in plain sight, it is not at all clear which lever will activate which rod.
+The machinery is in plain sight, but I cannot tell which lever will swing which hammer.
 
-Thankfully, there is also a "planning terminal", an extremely powerful simulation computer.
-The terminal stores a complete snapshot of the room, taken the moment I closed the door behind me.
+Thankfully, there is also a planning terminal, an extremely powerful simulation computer.
+The terminal has a program that simulates the contraption.
 
-The terminal has a program that simulates the contraption, with either of the two levers pulled.
-Although I want the juice, I leave that aside for the moment, tempted by another progam, which simulates the entire room, including me.
-
-I am, in fact, as perfectly predictable as the machine.
-I am a machine, a robot, and the simulation knows not only my hardware but my program.
+But I am tempted by its second program, which simulates the entire room, including me.
+It works because I am a robot, as perfectly predictable as the contraption.
 
 I run the whole-room simulation, eager to see how my choice goes.
-If I see myself pulling the lever and getting juice, I can then just pull that lever in real life.
+If I see myself pulling a lever and getting juice, then I know what to do.
+
 And if not, I figured, I could just do the opposite of what I did in the simulation.
-That seems impossible because the simulation is perfect, but for robot juice, what could stop me?
+That seems impossible, but for robot juice, what could stop me?
 
 Running it looks just like watching a security camera recording.
-I see myself walk in and look around, and realizing this will never go anywhere, I speed up the simulation.
-I see myself sitting down at the planning terminal and running this very program.
-On the little simulated screen, I see myself walking into the room, sitting down at the terminal.
-And almost too small to see, a simulated screen in the simulation, showing myself walking in.
+In 10x speed, I see myself walk in sit down at the planning terminal.
+
+On the little simulated screen, I again see myself walking into the room, starting up the planning terminal, and then almost too small to see, a simulated screen in that simulation.
 
 I realize, now, that the simulation is no longer running in faster than real time, but much slower, under the pressure of running hundreds, thousands of nested simulations.
 As curious as I was to see my own future, I lose patience.
