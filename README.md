@@ -4,7 +4,7 @@ There's a list of options, each maps to a consequence, you pick the consequence 
 That seems to have been the attitude before Newcomb's problem.
 But I think with a computational perspective, the same issues can be raised even in a simple scenario like "pull this lever for juice reward".
 
-# Pulling a lever for juice reward
+## Pulling a lever for juice reward
 
 I enter a room.
 On a high shelf is a bottle of delicious juice, sitting just on the edge but out of reach.
