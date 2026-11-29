@@ -21,7 +21,7 @@ And if not, I figured, I could just do the opposite of what I did in the simulat
 That seems impossible, but for robot juice, what could stop me?
 
 Running it looks just like watching a security camera recording.
-In 10x speed, I see myself walk in sit down at the planning terminal.
+In 10x speed, I see myself walk in and sit down at the planning terminal.
 
 On the little simulated screen, I again see myself walking into the room, starting up the planning terminal, and then almost too small to see, a simulated screen in that simulation.
 
