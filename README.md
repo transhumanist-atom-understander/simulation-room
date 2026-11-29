@@ -36,9 +36,9 @@ I pull the left lever and get my juice, the delicious juice that robots crave.
 ## What's wrong with excluding yourself from the simulation?
 
 Simulation in real life has a narrow scope, like the contraption-only simulation.
-As the robot in the simulation, I have my juice and have no complaint.
+This works, and the juice-craving robot has no complaint.
 
-But as the writer, I want to know, why couldn't we use whole-room simulation?
+But why couldn't we use whole-room simulation?
 Even with an arbitrarily powerful computer, do we really have to narrow the scope?
 
 Ultimately the reason I want to handle nested simulations is for game theory.
@@ -53,10 +53,10 @@ One idea is for the simulation to work like a videogame, with a playable avatar.
 This extends the boundary of the simulation past the contraption, but only as far as my skin.
 
 
-There's [a solution I like better](https://www.lesswrong.com/posts/xaYyNqg24hagyPKgj/how-to-prove-a-counterfactual-in-space-pizza-court?commentId=aebDTDgWumv2ak4kB) which simulates me as a mechanism.
-First of all, planning terminal no longer gives video, just displays "Left" or "Right".
-When I see its answer, I pull the corresponding lever, and then type into the computer either "juice" or "no juice".
+There's [a solution I like better](https://www.lesswrong.com/posts/xaYyNqg24hagyPKgj/how-to-prove-a-counterfactual-in-space-pizza-court?commentId=aebDTDgWumv2ak4kB), because it simulates me as a mechanism.
+First of all, the planning terminal no longer gives video, just displays "Left" or "Right".
+When I see its answer, I pull the corresponding lever, and then type into the terminal either "juice" or "no juice".
 
-The terminal does a whole room simulation, except for the terminal itself, which is replaced with a dummy.
-Actually it does two simulations, one with the dummy terminal displaying "Left", the other with it displaying "Right".
-The simulations continue until it gets the answers from my simulated self, then it displays whatever led to juice.
+Two get the answer, the terminal does two whole room simulations.
+In these simulations, the terminal is replaced with a dummy, displaying "Left" in one simulation and "Right" in the other.
+Once it gets the answers from my simulated self, it displays whatever led to juice.
