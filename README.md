@@ -39,13 +39,13 @@ Simulation in real life is like the contraption-only simulation.
 But it was not obvious that simulation _had_ to exclude the decider.
 
 The great decision theorist LJ Savage missed it, in his book _The Foundations of Statistics_.
-He defined an _act_ is a function that maps a state of the world to a consequence.
-Although "state of the world" sounds cosmic, he defines the "world" as "the object of interest".
-In his example of making an omelette and deciding what to do with an egg that may or may not be rotten, the world is the egg.
+He dicusses different definitions of "the state of the world", from "whether a particular egg is rotten" to "the exact and entire past, present, and future history of the universe".
+What he overlooks is that the more expansive definition includes the agent's actions and their consequences.
+This makes nonsense of his formalism, which defines "act" functions that map the same state of the world to different consequences.
 
-He reveals that he doesn't understand the necessity for this narrow focus in his discussion of another definition of "state of the world", which seems more appropriate for the name: the "exact and entire past, present, and future history of the universe".
-His objection is that it is "vague", and that "mathematical experience" justifies the use of "modest little worlds".
-_My_ objection is that we could not define two different acts mapping the same state to two different consequences, if the world includes "the future history of the universe" and thus the consequence.
+Penrose missed it, in _The Emperor's New Mind_.
+He considers the paradox that in a deterministic universe, "one could in principle calculate what one was going to do next, and then one could ‘decide’ to do something quite different".
+But his conclusion is that the time step in the underlying physics would have to be uncomputable.
 
 The juice-craving robot avoided this problem in the usual way, by simulating just the system of interest in their environment.
 I'd rather not rely on this.
